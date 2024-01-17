@@ -43,7 +43,7 @@ When you're in need of reliable Electricians in Terrell TX, All Tapz Electric is
 Electrical issues don't adhere to a schedule, and neither do we. We take pride in offering 24/7 Emergency Electrical Maintenance services. Our round-the-clock availability ensures that you have a reliable partner to address urgent electrical issues at any time. Your safety and peace of mind are our top priorities.
 
 ## Shining Bright: Lighting Contractor near you
-We don’t just stop at repairs and maintenance; we are also your dedicated [Lighting contractor in Terrell TX](https://alltapz.com/). Illuminate your space with confidence, knowing that our expert team is well-versed in the intricacies of lighting installations, repairs, and enhancements. From emergency lighting solutions to comprehensive installations, we bring light to every corner of your property.
+We don’t just stop at repairs and maintenance; we are also your dedicated **[Lighting contractor in Terrell TX](https://alltapz.com/)**. Illuminate your space with confidence, knowing that our expert team is well-versed in the intricacies of lighting installations, repairs, and enhancements. From emergency lighting solutions to comprehensive installations, we bring light to every corner of your property.
 
  
 ## Conclusion: Your Trusted Illuminators
