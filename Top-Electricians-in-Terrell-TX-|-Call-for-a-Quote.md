@@ -2,14 +2,21 @@ In the heart of Terrell, TX, where reliability meets excellence, All Tapz Electr
 
 ## Our Services
 •	Electricians
+
 •	Emergency electrical repair service
+
 •	Commercial electrician
+
 •	Electrical maintenance service
+
 •	24/7 emergency electrical maintenance
-•	Electric appliance repair service
+
 •	Electrical installation services
+
 •	Property electrical maintenance
+
 •	Electric facility repair services
+
 •	Lighting contractor 
 
  
